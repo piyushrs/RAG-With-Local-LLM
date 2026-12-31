@@ -24,7 +24,8 @@ device = torch.device('cuda:0' if torch.cuda.is_available() else 'cpu')
 
 embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-small-en-v1.5", device= device)
 
-hf_token = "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"
+# declare your hf_token
+# hf_token = 
 
 Settings.llm = Ollama(model="llama2", request_timeout=60.0)
 # llm = LlamaCPP(
